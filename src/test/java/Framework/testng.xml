@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="browser" value="chrome"/>
+  <classes>
+      <class name= "Framework.AutomationFramework1"/>
+      <class name= "Framework.AutomationFramework2"/>
+      <class name= "Framework.AutomationFramework3"/>
+      <class name= "Framework.AutomationFramework4"/>
+      <class name= "Framework.AutomationFramework5"/> 
+  </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
